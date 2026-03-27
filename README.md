@@ -163,7 +163,7 @@ This project demonstrates the real-world application of AI in improving academic
 
 ---
 
-## 📌 Future Scope (Optional)
+## 📌 Future Scope 
 
 - Mobile App Integration 📱  
 - Advanced NLP models 🤖  
